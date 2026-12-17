@@ -557,6 +557,51 @@ section[id],h2[id],h3[id]{scroll-margin-top:88px}
   .app-screens-grid::-webkit-scrollbar{display:none}
   .app-screen-card{flex:0 0 74%;scroll-snap-align:start}
 }
+
+/* App-Directory UI Layout: Sticky App Brand Bar + 2-Column Main & Sticky Sidebar */
+.bbar{
+  position:sticky;top:0;z-index:200;
+  background:rgba(4,13,9,0.97);
+  border-bottom:1px solid rgba(212,175,55,0.28);padding:0.6rem 0;
+}
+.bbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bbar-left{display:flex;align-items:center;gap:0.75rem;min-width:0}
+.bbar-left img{width:40px;height:40px;border-radius:10px;border:1px solid rgba(212,175,55,0.35);flex-shrink:0}
+.bbar-title{font-size:0.98rem;font-weight:700;color:#F8FAFC;line-height:1.2}
+.bbar-sub{font-size:0.76rem;color:#94A3B8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bbar-btn{min-height:40px;padding:0.5rem 1.15rem;border-radius:9999px;background:linear-gradient(135deg,#F6E27A 0%,#D4AF37 100%);color:#040D09!important;font-weight:700;font-size:0.86rem;text-decoration:none;white-space:nowrap;box-shadow:0 4px 16px rgba(212,175,55,0.25)}
+.site-header{position:relative!important;top:auto!important}
+
+.dir-shell{display:block;padding:1.75rem 0}
+@media (min-width:1025px){.dir-shell{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:2.25rem;align-items:start;padding:2.5rem 0}}
+.dir-main{min-width:0;display:block}
+.dir-main > section + section,.dir-main > .section + .section{margin-top:2.5rem}
+.dir-sidebar{position:sticky;top:76px;display:flex;flex-direction:column;gap:1.25rem}
+.widget{background:rgba(11,33,23,0.72);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:1.25rem;box-shadow:inset 0 1px 0 rgba(255,255,255,0.06),0 12px 28px rgba(0,0,0,0.4)}
+.widget h3{margin:0 0 0.85rem;font-size:1.05rem;color:#E8C56B}
+.widget-search form{display:flex;gap:0.5rem}
+.widget-search input{flex:1;min-width:0;min-height:42px;padding:0.5rem 0.9rem;border-radius:9999px;border:1px solid rgba(255,255,255,0.14);background:rgba(4,13,9,0.8);color:#F8FAFC;font-size:0.88rem}
+.widget-search button{min-height:42px;padding:0 1rem;border-radius:9999px;border:none;background:linear-gradient(135deg,#F6E27A 0%,#D4AF37 100%);color:#040D09;font-weight:700;cursor:pointer}
+.widget-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0.65rem}
+.widget-list a{color:#CBD5E1;text-decoration:none;font-size:0.9rem;display:flex;justify-content:space-between;align-items:center;padding:0.35rem 0;border-bottom:1px solid rgba(255,255,255,0.06)}
+.widget-list a:hover{color:#F6E27A}
+.widget-chips{display:flex;flex-wrap:wrap;gap:0.5rem}
+.widget-chip{padding:0.4rem 0.8rem;border-radius:9999px;background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.3);color:#6EE7B7!important;font-size:0.8rem;font-weight:600;text-decoration:none}
+.widget-chip:hover{background:rgba(212,175,55,0.14);border-color:rgba(212,175,55,0.4);color:#F6E27A!important}
+.widget-note{border-left:3px solid #D4AF37}
+.widget-note p{margin:0;font-size:0.86rem;color:#94A3B8;line-height:1.5}
+
+@media (max-width:1024px){
+  .dir-shell{grid-template-columns:1fr;gap:2rem}
+  .dir-sidebar{position:static}
+}
+@media (max-width:640px){
+  .bbar-sub{display:none}
+  .bbar-title{font-size:0.9rem}
+  .bbar-btn{padding:0.45rem 0.9rem;font-size:0.8rem}
+}
+
+.dir-main > section:nth-child(n+3){content-visibility:auto;contain-intrinsic-size:1px 500px}
 </style>
 
   <script type="application/ld+json">
@@ -769,6 +814,19 @@ section[id],h2[id],h3[id]{scroll-margin-top:88px}
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+    <div class="bbar" role="region" aria-label="Official App Download Bar">
+    <div class="container bbar-inner">
+      <div class="bbar-left">
+        <img src="assets/icons/logo-mark.png" alt="Diwa Joy app icon" width="40" height="40" decoding="async">
+        <div>
+          <div class="bbar-title">Diwa Joy App (v1.0.3)</div>
+          <div class="bbar-sub">46.85 MB &bull; Android 8.0-16+ &bull; Official Build</div>
+        </div>
+      </div>
+      <a class="bbar-btn" href="https://diwajoyshare.club?pid=298893720&amp;channel=2010002&amp;pkg=com.diwajoy002.app" target="_blank" rel="noopener noreferrer">Download APK</a>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-logo" href="./">
@@ -856,7 +914,9 @@ section[id],h2[id],h3[id]{scroll-margin-top:88px}
       </div>
     </div>
 
-    <section class="section section--alt" id="about-diwajoy">
+        <div class="container dir-shell">
+      <div class="dir-main">
+        <section class="section section--alt" id="about-diwajoy">
       <div class="container split-band">
         <div>
           <span class="eyebrow">What Is Diwa Joy?</span>
@@ -1165,6 +1225,45 @@ section[id],h2[id],h3[id]{scroll-margin-top:88px}
         </div>
       </div>
     </section>
+      </div>
+      <aside class="dir-sidebar" aria-label="Quick Search &amp; Guide Directory">
+        <section class="widget widget-search">
+          <h3>Search Diwa Joy Guides</h3>
+          <form action="blog/index.html" method="get" role="search">
+            <label for="side-search" class="skip-link">Search guides</label>
+            <input id="side-search" name="q" type="search" placeholder="Search OTP, Hindi, APK..." autocomplete="off">
+            <button type="submit">Go</button>
+          </form>
+        </section>
+
+        <section class="widget">
+          <h3>Featured Guides</h3>
+          <ul class="widget-list">
+            <li><a href="blog/what-is-diwa-joy.html"><span>What Is Diwa Joy App?</span><span>&rarr;</span></a></li>
+            <li><a href="blog/diwa-joy-apk-download-kaise-karein-hindi.html"><span>Hindi APK Download Guide</span><span>&rarr;</span></a></li>
+            <li><a href="blog/diwa-joy-otp-login-problem-fix-hindi.html"><span>Hindi OTP &amp; Login Fixes</span><span>&rarr;</span></a></li>
+            <li><a href="blog/diwa-joy-app-safety-checklist.html"><span>9 APK Security Checks</span><span>&rarr;</span></a></li>
+            <li><a href="blog/diwa-joy-android-14-15-16-guide.html"><span>Android 14, 15 &amp; 16 Setup</span><span>&rarr;</span></a></li>
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h3>Categories</h3>
+          <div class="widget-chips">
+            <a class="widget-chip" href="blog/index.html?q=install">Setup &amp; Install</a>
+            <a class="widget-chip" href="blog/index.html?q=security">Security</a>
+            <a class="widget-chip" href="blog/index.html?q=fix">Troubleshooting</a>
+            <a class="widget-chip" href="blog/index.html?q=hindi">Hindi Guides</a>
+            <a class="widget-chip" href="blog/index.html?q=compatibility">Specs &amp; OEM</a>
+          </div>
+        </section>
+
+        <section class="widget widget-note">
+          <h3>Before You Install</h3>
+          <p><strong>Package:</strong> <code>com.diwajoy.app</code><br><strong>Version:</strong> v1.0.3 (46.85 MB)<br><strong>Safety:</strong> Keep Google Play Protect ON and review our <a href="responsible-gaming.html">18+ Safe Play</a> guidelines.</p>
+        </section>
+      </aside>
+    </div>
   </main>
 
   <footer class="site-footer">
