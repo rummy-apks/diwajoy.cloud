@@ -558,3 +558,37 @@ section[id],h2[id],h3[id]{scroll-margin-top:88px}
 }
 
 .dir-main > section:nth-child(n+3){content-visibility:auto;contain-intrinsic-size:1px 500px}
+
+/* Store Badges (Google Play & App Store) + Sticky Bottom Offerbar */
+body{padding-bottom:78px}
+.store-badges{display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1rem}
+.store-badge{
+  display:inline-flex;align-items:center;gap:0.65rem;
+  min-height:50px;padding:0.45rem 1.05rem;border-radius:12px;
+  background:#040D09;border:1.5px solid rgba(212,175,55,0.55);
+  color:#FFFFFF!important;text-decoration:none;
+  
+  transition:transform 0.16s ease,border-color 0.18s ease,box-shadow 0.18s ease;
+}
+.store-badge:hover{transform:translateY(-2px);border-color:#F6E27A;box-shadow:0 8px 22px rgba(212,175,55,0.28)}
+.store-badge svg{width:24px;height:24px;flex-shrink:0;display:block}
+.store-badge-text{display:flex;flex-direction:column;line-height:1.12;text-align:left}
+.store-badge-kicker{font-size:0.65rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#CBD5E1}
+.store-badge-name{font-size:1.02rem;font-weight:700;color:#FFFFFF;letter-spacing:-0.01em}
+
+.offerbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:220;
+  display:flex;align-items:center;justify-content:center;gap:0.85rem;
+  padding:0.55rem 1rem calc(0.55rem + env(safe-area-inset-bottom));
+  background:rgba(4,13,9,0.97);
+  border-top:1px solid rgba(212,175,55,0.38);
+  contain:layout style paint;
+}
+.offerbar .store-badge{min-height:46px;padding:0.4rem 1rem}
+@media (max-width:640px){
+  body{padding-bottom:74px}
+  .store-badges .store-badge{flex:1 1 140px;justify-content:center}
+  .offerbar{gap:0.55rem;padding:0.5rem 0.65rem calc(0.5rem + env(safe-area-inset-bottom))}
+  .offerbar .store-badge{flex:1 1 0;min-width:0;justify-content:center;padding:0.4rem 0.6rem}
+  .offerbar .store-badge-name{font-size:0.9rem}
+}
