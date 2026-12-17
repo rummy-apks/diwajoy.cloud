@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Disallow: /404.html
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# LLM / AEO Guides
+# https://diwajoy.cloud/llms.txt
+# https://diwajoy.cloud/llms-full.txt
+
+Sitemap: https://diwajoy.cloud/sitemap.xml
+Sitemap: https://diwajoy.cloud/sitemap-blog.xml
+Sitemap: https://diwajoy.cloud/sitemap-images.xml
