@@ -593,3 +593,119 @@ body{padding-bottom:78px}
   .offerbar .store-badge{flex:1 1 0;min-width:0;justify-content:center;padding:0.38rem 0.55rem}
   .offerbar .store-badge-name{font-size:0.88rem}
 }
+
+/* === LIGHT THEME LAYER === */
+:root{
+  --bg-page:#F6FAF7;
+  --bg-surface:#FFFFFF;
+  --bg-alt:#ECFDF5;
+  --text-main:#0F172A;
+  --text-body:#334155;
+  --text-muted:#475569;
+  --emerald:#059669;
+  --emerald-dark:#065F46;
+  --gold:#FFC629;
+  --gold-text:#92400E;
+}
+body{background:#F6FAF7!important;color:#1E293B!important}
+h1,h2,h3,h4,h5,h6,.hero-title-line{color:#064E3B!important}
+.hero-title-gold{color:#B45309!important}
+p,li,.hero-lead,.page-hero p,.section p,.section-lead{color:#334155!important}
+a{color:#065F46}
+a:hover{color:#059669}
+
+.bbar{background:rgba(255,255,255,0.97)!important;border-bottom:1px solid rgba(5,150,105,0.18)!important}
+.bbar-title{color:#064E3B!important}
+.bbar-sub{color:#475569!important}
+
+.site-header{background:rgba(255,255,255,0.96)!important;border-bottom:1px solid rgba(5,150,105,0.16)!important}
+.brand-diwa{color:#064E3B!important}
+.brand-joy{color:#B45309!important}
+.nav-link{color:#0F172A!important}
+.nav-link:hover,.nav-link[aria-current="page"]{color:#059669!important}
+.nav-toggle{background:#ECFDF5!important;color:#064E3B!important;border:1px solid rgba(5,150,105,0.3)!important}
+.primary-nav.is-open{background:#FFFFFF!important;border-bottom:1px solid rgba(5,150,105,0.22)!important;box-shadow:0 16px 32px rgba(6,27,18,0.12)!important}
+
+.hero,.page-hero{background:linear-gradient(180deg,#ECFDF5 0%,#F6FAF7 100%)!important}
+.section{background:#F6FAF7}
+.section--alt{background:#ECFDF5!important}
+
+.eyebrow{background:#D1FAE5!important;color:#065F46!important;border:1px solid rgba(5,150,105,0.28)!important}
+.eyebrow--gold{background:#FEF3C7!important;color:#92400E!important;border:1px solid rgba(217,119,6,0.35)!important}
+
+.btn--primary,.bbar-btn{background:linear-gradient(135deg,#FFC629 0%,#F59E0B 100%)!important;color:#061B12!important;border:none!important}
+.btn--secondary{background:#047857!important;color:#FFFFFF!important;border:1px solid #047857!important}
+.btn--secondary:hover{background:#065F46!important;color:#FFFFFF!important}
+.btn--ghost{background:#FFFFFF!important;color:#065F46!important;border:1.5px solid #059669!important}
+.btn--ghost:hover{background:#ECFDF5!important;color:#064E3B!important}
+
+.ticker-strip{background:#FFFFFF!important;border-top:1px solid rgba(5,150,105,0.18)!important;border-bottom:1px solid rgba(5,150,105,0.18)!important;color:#064E3B!important}
+.ticker-dot{background:#059669!important}
+
+.card,.faq-item,.info-table-wrap,.notice,.cta-banner,.widget,.app-screen-card,.hig-list-group,.sxo-filter-bar,.smo-share,.hig-meta-strip{
+  background:#FFFFFF!important;
+  border:1px solid rgba(5,150,105,0.18)!important;
+  color:#1E293B!important;
+  box-shadow:0 2px 8px rgba(6,27,18,0.05)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+.section--alt .card,.section--alt .faq-item,.section--alt .info-table-wrap,.section--alt .hig-list-group{background:#FFFFFF!important}
+.card h3,.card h3 a,.widget h3,.app-screen-card h3{color:#064E3B!important}
+.card h3 a:hover{color:#059669!important}
+.app-screen-card p,.widget-note p,.hig-meta-label,.hig-meta-sub,.hig-list-key{color:#475569!important}
+.hig-meta-value,.hig-list-val{color:#064E3B!important}
+.hig-meta-item{border-right-color:rgba(5,150,105,0.15)!important}
+.hig-list-row{border-bottom-color:rgba(5,150,105,0.12)!important}
+.hig-icon-badge{background:#ECFDF5!important;border-color:rgba(5,150,105,0.28)!important;color:#065F46!important}
+.hig-icon-badge--gold{background:#FEF3C7!important;border-color:rgba(217,119,6,0.35)!important;color:#92400E!important}
+.app-screen-frame{background:#ECFDF5!important;border-color:rgba(5,150,105,0.22)!important}
+
+.info-table th{background:#ECFDF5!important;color:#064E3B!important;border-bottom:1px solid rgba(5,150,105,0.22)!important}
+.info-table td{background:#FFFFFF!important;color:#1E293B!important;border-bottom:1px solid rgba(5,150,105,0.12)!important}
+.section--alt .info-table td{background:#FFFFFF!important}
+
+.faq-question{color:#064E3B!important}
+.faq-answer{color:#334155!important}
+.faq-icon{color:#059669!important}
+
+.cta-banner{background:linear-gradient(135deg,#ECFDF5 0%,#FEF3C7 100%)!important;border:1px solid rgba(5,150,105,0.28)!important}
+.cta-banner h2,.cta-banner h3{color:#064E3B!important}
+.cta-banner p{color:#334155!important}
+
+.widget-search input,.sxo-search{background:#F8FAFC!important;color:#0F172A!important;border:1px solid rgba(5,150,105,0.28)!important}
+.widget-search input::placeholder,.sxo-search::placeholder{color:#64748B!important}
+.widget-list a{color:#334155!important;border-bottom-color:rgba(5,150,105,0.12)!important}
+.widget-list a:hover{color:#059669!important}
+.widget-chip{background:#ECFDF5!important;border-color:rgba(5,150,105,0.28)!important;color:#065F46!important}
+.widget-chip:hover{background:#FEF3C7!important;border-color:rgba(217,119,6,0.35)!important;color:#92400E!important}
+.sxo-pill{background:#F8FAFC!important;color:#334155!important;border-color:rgba(5,150,105,0.22)!important}
+.sxo-pill.is-active{background:linear-gradient(135deg,#FFC629 0%,#F59E0B 100%)!important;color:#061B12!important}
+.smo-share-label{color:#064E3B!important}
+.smo-btn{background:#F8FAFC!important;color:#064E3B!important;border-color:rgba(5,150,105,0.25)!important}
+code{background:#ECFDF5!important;color:#065F46!important}
+
+.offerbar{
+  background:transparent!important;
+  border:none!important;
+  box-shadow:none!important;
+  padding:0!important;
+  gap:0.65rem!important;
+}
+.store-badge{
+  border:none!important;
+  border-radius:10px!important;
+  color:#FFFFFF!important;
+  box-shadow:0 4px 12px rgba(0,0,0,0.18)!important;
+}
+.store-badge-kicker{color:rgba(255,255,255,0.92)!important}
+.store-badge--play{background:#15803D!important}
+.store-badge--play:hover{background:#166534!important}
+.store-badge--apple{background:#0066CC!important}
+.store-badge--apple:hover{background:#0052A3!important}
+.back-to-top{bottom:86px!important;right:18px!important;background:#059669!important;color:#FFFFFF!important;border:1px solid rgba(255,255,255,0.3)!important}
+
+.site-footer{background:#E6F4EC!important;border-top:1px solid rgba(5,150,105,0.22)!important;color:#1E293B!important}
+.footer-heading{color:#064E3B!important}
+.footer-desc,.footer-bottom p{color:#334155!important}
+.footer-links a{color:#065F46!important}
+.footer-links a:hover{color:#059669!important}
