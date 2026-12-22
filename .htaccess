@@ -1,3 +1,4 @@
+AddDefaultCharset UTF-8
 # Diwa Joy — cPanel Apache Canonical Redirect, Caching & Compression
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -20,6 +21,9 @@
 </IfModule>
 
 <IfModule mod_headers.c>
+  <FilesMatch "\.(html|htm)$">
+    Header set Content-Type "text/html; charset=UTF-8"
+  </FilesMatch>
   <FilesMatch "\.(webp|png|svg)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>

@@ -711,3 +711,6 @@ code{background:#ECFDF5!important;color:#065F46!important}
 .footer-links a:hover{color:#059669!important}
 
 #quick-start-directory{content-visibility:auto;contain-intrinsic-size:1px 900px}
+
+.widget-title,.screen-title,.card-title{font-family:var(--font-display);font-weight:700;font-size:1.06rem;line-height:1.35;color:#064E3B!important;margin:0 0 0.6rem}
+.footer-heading{font-family:var(--font-display);font-weight:700;font-size:1rem;color:#064E3B!important;margin:0 0 0.85rem}
